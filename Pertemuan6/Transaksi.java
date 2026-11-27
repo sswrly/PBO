@@ -1,3 +1,5 @@
+package Pertemuan6;
+
 // Pertemuan 6: Implementasi Encapsulation dalam studi kasus
 public class Transaksi {
     private Hewan hewan;

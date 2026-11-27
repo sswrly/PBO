@@ -1,3 +1,5 @@
+package Pertemuan9;
+
 public class Kucing extends Hewan {
     private boolean buluPanjang;
 

@@ -1,3 +1,5 @@
+package Pertemuan9;
+
 public class Anjing extends Hewan {
     public Anjing(String nama, int umur) {
         super(nama, umur);

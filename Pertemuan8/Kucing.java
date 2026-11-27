@@ -1,3 +1,5 @@
+package Pertemuan8;
+
 // subclass: mewarisi class Hewan
 public class Kucing extends Hewan {
     public Kucing(String nama, int umur) {

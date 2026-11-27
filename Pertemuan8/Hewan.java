@@ -1,3 +1,5 @@
+package Pertemuan8;
+
 // Pertemuan 8: Inheritance Basic (superclass)
 public class Hewan {
     private String nama;

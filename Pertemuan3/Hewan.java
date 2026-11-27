@@ -1,3 +1,5 @@
+package Pertemuan3;
+
 // Pertemuan 3: Control Statement
 public class Hewan {
     String nama;

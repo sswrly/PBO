@@ -1,3 +1,5 @@
+package Pertemuan9;
+
 // multilevel inheritance: AnakAnjing -> Anjing -> Hewan
 public class AnakAnjing extends Anjing {
     public AnakAnjing(String nama, int umur) {

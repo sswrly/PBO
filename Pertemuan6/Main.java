@@ -1,3 +1,5 @@
+package Pertemuan6;
+
 import java.util.Scanner;
 
 public class Main {
@@ -30,6 +32,7 @@ public class Main {
             treatment = new Treatment("Periksa Kesehatan", 100000);
         } else {
             System.out.println("Pilihan tidak ada.");
+            input.close();
             return;
         }
 
@@ -40,5 +43,7 @@ public class Main {
             System.out.print("Uang kurang, masukkan lagi : ");
         }
         transaksi.cetakStruk();
+    input.close();
     }
 }
+

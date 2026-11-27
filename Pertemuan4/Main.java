@@ -1,3 +1,5 @@
+package Pertemuan4;
+
 import java.util.Scanner;
 
 public class Main {
@@ -35,6 +37,7 @@ public class Main {
         int harga = hargaTreatment(pilihan);
         if (harga == 0 || jumlah <= 0) {
             System.out.println("Input tidak valid.");
+            input.close();
             return;
         }
 
@@ -48,5 +51,6 @@ public class Main {
         System.out.println();
         hewan.tampilkanData();
         System.out.println("Total biaya : Rp" + total);
+        input.close();
     }
 }

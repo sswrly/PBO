@@ -1,3 +1,5 @@
+package Pertemuan5;
+
 public class Main {
     public static void main(String[] args) {
         Hewan hewan = new Hewan("Milo", "Kucing", 8);

@@ -1,3 +1,5 @@
+package Pertemuan4;
+
 // Pertemuan 4: Function and Parameter
 public class Hewan {
     String nama;

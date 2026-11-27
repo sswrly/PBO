@@ -1,3 +1,5 @@
+package Pertemuan3;
+
 import java.util.Scanner;
 
 public class Main {
@@ -51,5 +53,6 @@ public class Main {
         System.out.println();
         hewan.tampilkanData();
         System.out.println("Total biaya : Rp" + total);
+        input.close();
     }
 }

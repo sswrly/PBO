@@ -1,3 +1,5 @@
+package Pertemuan6;
+
 public class Pemilik {
     private String nama;
     private String noHp;

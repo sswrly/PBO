@@ -1,3 +1,5 @@
+package Pertemuan5;
+
 // Pertemuan 5: Encapsulation (Concept)
 public class Hewan {
     // atribut private: tidak bisa diakses langsung dari luar class

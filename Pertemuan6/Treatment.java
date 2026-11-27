@@ -1,3 +1,5 @@
+package Pertemuan6;
+
 public class Treatment {
     private String namaTreatment;
     private int harga;

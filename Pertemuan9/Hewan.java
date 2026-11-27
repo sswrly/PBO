@@ -1,3 +1,5 @@
+package Pertemuan9;
+
 // Pertemuan 9: Inheritance Details (Case Study)
 public class Hewan {
     protected String nama;  // protected: bisa diakses subclass

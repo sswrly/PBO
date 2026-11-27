@@ -1,3 +1,5 @@
+package Pertemuan6;
+
 public class Hewan {
     private String nama;
     private String jenis;

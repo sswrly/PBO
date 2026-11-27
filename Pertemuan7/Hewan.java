@@ -1,3 +1,5 @@
+package Pertemuan7;
+
 // Pertemuan 7: Memory Management
 public class Hewan {
     // static: hanya satu, dipakai bersama semua object
